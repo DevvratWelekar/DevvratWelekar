@@ -4,7 +4,7 @@
 
 **2026 B.Tech CSE Graduate | Data Science, Analytics & GenAI**
 
-**[LinkedIn](https://linkedin.com)** • **[Streamlit Cloud](https://streamlit.io)** • **[Email](mailto:devwelekar@gmail.com)**
+**[LinkedIn](https://linkedin.com)** • **[Email](mailto:devwelekar@gmail.com)**
 
 </div>
 
