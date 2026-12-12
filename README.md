@@ -4,7 +4,7 @@
 
 **2026 B.Tech CSE Graduate | Data Science, Analytics & GenAI**
 
-**[LinkedIn](https://linkedin.com)** • **[Email](mailto:devwelekar@gmail.com)**
+**[LinkedIn](https://www.linkedin.com/in/devvrat-welekar-31153731a/)** • **[Email](mailto:devwelekar@gmail.com)**
 
 </div>
 
