@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Devvrat Welekar 
+# Hi, I'm Devvrat Welekar
 
 **2026 B.Tech CSE Graduate | Data Science, Analytics & GenAI**
 
